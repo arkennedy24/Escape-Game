@@ -94,7 +94,14 @@ public class PuzzleManager : MonoBehaviour
                 // }
             }
             Debug.Log("Puzzle solved!");
-            inventoryManager.DisplayMessage("Puzzle solved!");
+            if (puzzle.IsDoor)
+            {
+                inventoryManager.DisplayMessage("Unlocked!");
+            }
+            else
+            {
+                inventoryManager.DisplayMessage("Puzzle solved!");
+            }
             if (puzzle.HasCompletedAction)
             {
                 puzzle.CompleteAction(puzzle.CompletedActionObject);

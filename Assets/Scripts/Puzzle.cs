@@ -8,13 +8,14 @@ public class Puzzle
         [SerializeField] string puzzlePieceName;
         [SerializeField] int puzzlePieceAmount;
         [SerializeField] bool puzzleIsSolved;
+        [SerializeField] bool isDoor;
         [SerializeField] GameObject completedActionObject;
         [SerializeField] int piecesPlaced;
         [SerializeField] bool hasCompletedAction;
         
 
         // A constructor makes it easy to add items via code
-        public Puzzle(string name, string pieceName, int amountOfPieces, bool isSolved, bool doesHaveCompletedAction)
+        public Puzzle(string name, string pieceName, int amountOfPieces, bool isSolved, bool doesHaveCompletedAction, bool thisIsDoor)
         {
             puzzleName = name;
             puzzlePieceName = pieceName;
@@ -22,6 +23,7 @@ public class Puzzle
             puzzleIsSolved = isSolved;
             piecesPlaced = 0;
             hasCompletedAction = doesHaveCompletedAction;
+            isDoor = thisIsDoor;
         }
 
         public string PuzzleName
@@ -30,6 +32,11 @@ public class Puzzle
         set { puzzleName = value; }
     }
     
+    public bool IsDoor
+    {
+        get { return isDoor; }
+        set { isDoor = value; }
+    }
 
         public string PuzzlePieceName
         {

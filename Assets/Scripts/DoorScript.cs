@@ -38,7 +38,7 @@ public class DoorScript : MonoBehaviour
         if (!door.NeedsKey)
         {
              door.DoorButton.GetComponent<Button>().image.sprite = door.OpenSprite;
-            door.DoorButton.transform.SetAsFirstSibling(); // Bring the door to the Back of the hierarchy
+            door.DoorButton.transform.SetAsLastSibling(); // Bring the door to the Back of the hierarchy
             door.IsOpen = true;
             Debug.Log("Door opened!");
         }
@@ -53,7 +53,7 @@ public class DoorScript : MonoBehaviour
             else
             {
                 door.DoorButton.GetComponent<Button>().image.sprite = door.OpenSprite;
-                door.DoorButton.transform.SetAsFirstSibling(); // Bring the door to the Back of the hierarchy
+                door.DoorButton.transform.SetAsLastSibling(); // Bring the door to the Back of the hierarchy
                 Debug.Log("Door opened!");
                 door.IsOpen = true;
             }
@@ -63,7 +63,7 @@ public class DoorScript : MonoBehaviour
      {
         //Add param to get correct door//)
          door.DoorButton.GetComponent<Button>().image.sprite = door.ClosedSprite;
-         door.DoorButton.transform.SetAsLastSibling(); // Send the door to the front of the hierarchy
+         door.DoorButton.transform.SetAsFirstSibling(); // Send the door to the front of the hierarchy
          door.IsOpen = false;
          Debug.Log("Door closed!");
      }

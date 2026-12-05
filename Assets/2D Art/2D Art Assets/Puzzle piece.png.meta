@@ -178,7 +178,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Puzzle piece_0
+      name: Puzzle Piece_0
       rect:
         serializedVersion: 2
         x: 4
@@ -186,7 +186,7 @@ TextureImporter:
         width: 459
         height: 477
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -203,7 +203,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fda542630df61e341b1d527c6ea2b062
     internalID: 0
     vertices: []
     indices: 
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Puzzle piece_0: 2018223832411624295
+      Puzzle Piece_0: 2018223832411624295
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

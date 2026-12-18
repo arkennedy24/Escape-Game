@@ -42,4 +42,15 @@ public class SettingsUIPanel : MonoBehaviour
         }
 
     }
-}
+
+        public void ResumeGame()
+        {
+            Time.timeScale = 1;
+        }
+
+        public void PauseGame()
+        {
+            Time.timeScale = 0;
+        }
+
+    }

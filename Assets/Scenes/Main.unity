@@ -2751,7 +2751,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.05186573, y: 0.03356423}
   m_AnchorMax: {x: 0.90400004, y: 0.97143775}
-  m_AnchoredPosition: {x: 181.55621, y: -71.94554}
+  m_AnchoredPosition: {x: 181.55623, y: -71.94556}
   m_SizeDelta: {x: -1846.945, y: -1132.602}
   m_Pivot: {x: -0.01, y: 0.5}
 --- !u!114 &488661643
@@ -2989,7 +2989,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.05186573, y: 0.03356423}
   m_AnchorMax: {x: 0.90400004, y: 0.97143775}
-  m_AnchoredPosition: {x: -141.09875, y: -150.892}
+  m_AnchoredPosition: {x: -141.09872, y: -150.892}
   m_SizeDelta: {x: -1843.082, y: -1135.615}
   m_Pivot: {x: -0.01, y: 0.5}
 --- !u!114 &557026187
@@ -7586,7 +7586,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.05186573, y: 0.03356423}
   m_AnchorMax: {x: 0.90400004, y: 0.97143775}
-  m_AnchoredPosition: {x: 612.87085, y: 126.99994}
+  m_AnchoredPosition: {x: 612.87085, y: 126.999954}
   m_SizeDelta: {x: -1632.6129, y: -1010.0681}
   m_Pivot: {x: -0.01, y: 0.5}
 --- !u!114 &1257315520
@@ -12194,7 +12194,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 48f0df9cf91db6e4db13d919dbe7b17d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.118
+  m_Volume: 0.061
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -13893,7 +13893,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.05186573, y: 0.03356423}
   m_AnchorMax: {x: 0.90400004, y: 0.97143775}
-  m_AnchoredPosition: {x: 10.166, y: 133}
+  m_AnchoredPosition: {x: 10.166002, y: 133.00002}
   m_SizeDelta: {x: -1604.8264, y: -980.9978}
   m_Pivot: {x: -0.01, y: 0.5}
 --- !u!114 &1977444189
@@ -14416,7 +14416,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 2
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1823174379}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
